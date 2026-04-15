@@ -1,6 +1,8 @@
 let numero = Number(prompt("Insira um Número:"));
 
-if (isNaN(numero)) {
+// Number que a variá vel seja lida como número  
+
+if (isNaN(numero)) { //inNan declara verdadeiro se não for um número
     alert("Você não digitou um número");
 }
 else {
