@@ -1,11 +1,11 @@
-let altura = Number(prompt(`Insira a sua altura para ver se você pode entrar no brinquedo:`));
+let senha = prompt(`Insira sua senha:`);
+let confirmacaoDeSenha = prompt(`Insira sua senha novamente:`);
 
-if (isNaN(altura)) {
-    alert(`Você não inseriu um número`)
+// senha serve para que o usuário digite a sua palavra chave
+// confirmacaoDeSenha serve para confirmar se o que foi digitado é a a mesma coisa que a palavra chave
+
+if (senha==confirmacaoDeSenha) {
+    alert(`Acesso permitido`);
 } else {
-    if (altura >= 1.40) {
-        alert(`Você pode entrar o brinquedo`)
-    } else {
-        alert(`Você não pode entrar o brinquedo`)
-    }
+    alert(`Senha incorreta`);
 }
