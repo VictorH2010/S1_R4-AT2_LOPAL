@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="ex.2"/>
+        <attribute name="authors" value="I1HN"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-04-15 10:16:38 "/>
+        <attribute name="created" value="STFITjtFQ0U0MzZTRU5BSTI3OzIwMjYtMDQtMTU7IjA3OjUyOjU0ICI7MjMwNQ=="/>
+        <attribute name="edited" value="STFITjtFQ0U0MzZTRU5BSTI3OzIwMjYtMDQtMTU7IjEwOjE2OjM4ICI7MzsyNDEx"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="valCompra, cashback, valFinalDesc, desconto" type="Real" array="False" size=""/>
+            <output expression="&quot;Insira o valor da sua compra em R$:&quot;" newline="True"/>
+            <input variable="valCompra"/>
+            <if expression="valCompra &gt;= 150">
+                <then>
+                    <assign variable="desconto" expression="(valCompra * 0.02)"/>
+                    <output expression="&quot;Voc&#234; obteve um desconto de 2% &quot;&amp;ToFixed(desconto,2)&amp;&quot;R$&quot;" newline="True"/>
+                    <assign variable="valFinalDesc" expression="(valCompra * 0.98)"/>
+                    <output expression="&quot;O valor final da sua compra &#233; &quot;&amp;valFinalDesc&amp;&quot; R$&quot;" newline="True"/>
+                </then>
+                <else>
+                    <assign variable="cashback" expression="(valCompra * 0.02)"/>
+                    <output expression="&quot;O valor final da sua compra &#233;: &quot;&amp;ToFixed(valCompra,2)&amp;&quot;R$&quot;" newline="True"/>
+                    <output expression="&quot;Voc&#234; obteve um cashback de 2% &quot;&amp;ToFixed(cashback,2)&amp;&quot;R$&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
