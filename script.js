@@ -3,7 +3,10 @@ let cashback = valCompra * 0.02;
 let valFinalDesc = valCompra * 0.98;
 let desconto = valCompra * 0.02;
 
-if (isNaN(valCompra)) {
+//valCompra = valor da compra 
+//valFinalDesc = valor final com desconto
+
+if (isNaN(valCompra)) { //isNaN = verdadeiro se não for um número
     alert(`Você não digitou um número!`)
 }
 else {
